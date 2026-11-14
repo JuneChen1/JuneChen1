@@ -41,7 +41,7 @@
 ## 🚀 團隊協作專案 | Projects
 * **圖片壓縮與轉檔** — 為圖片檔案進行尺寸調整、格式轉換的工具。
   
-  [專案連結](https://github.com/suanriz/imageCompress)
+  [專案連結](https://github.com/JuneChen1/imageCompress)
    <details>
   <summary>💡 核心功能 </summary>
   
