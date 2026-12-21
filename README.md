@@ -66,7 +66,8 @@
 
 ## ✍️ 技術寫作 | Blog
 我喜歡將學習到的知識內化並分享出來，歡迎看看我的技術文章：
-* **Medium Profile**：👉 [我的 Medium](https://medium.com/@juneee)
+* [Medium](https://medium.com/@juneee)
+* [HackMD](https://hackmd.io/community/@junenaga)
 
 ---
 
