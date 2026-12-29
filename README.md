@@ -1,8 +1,8 @@
-# Hi, I'm June! 👋
+# Hi, I'm June!
 
 歡迎來到我的 GitHub 空間！我是一位熱衷於技術分享、正在持續精進程式能力的開發者。
 
-噢對了，同時也非常喜歡貓咪 🐱
+👉 專案展示主頁：[https://junenaga.com](https://junenaga.com/)
 
 ---
 
