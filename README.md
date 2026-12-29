@@ -36,6 +36,19 @@
   * **批次轉檔**：將圖片批次轉換為 WebP、JPEG、PNG 或 AVIF 格式，轉為 JPEG 時提供自訂背景填色以處理透明圖層。
   </details>
 
+* **影片工具箱 | Video Toolbox** — 提供瀏覽器端影片轉 GIF、剪輯影片與擷取畫面等功能。
+
+  [專案連結](https://github.com/JuneChen1/video-tools)
+  <details>
+  <summary>💡 核心功能 </summary>
+
+  * **影片轉 GIF**：指定起點與長度（3 / 5 / 10 秒），支援調整幀率（5–15 fps）與寬度（320–640 px），並透過兩階段調色盤提升畫質。
+  * **剪輯影片**：以 0.1 秒精度設定起終點，提供不重編碼、保留原畫質與容器的「快速模式」；以及重新編碼為 H.264 + AAC MP4 的「精準模式」。
+  * **擷取畫面**：免載入 ffmpeg，直接透過瀏覽器播放與 canvas 即時擷取原始解析度畫面（最多 20 張），支援 PNG 無損或 JPEG 格式。
+  * **本地隱私處理**：基於 WebAssembly 在瀏覽器內完成所有運算，單檔上限 650 MB，支援 MP4、MOV、MKV、WebM 等多種格式。
+  </details>
+  
+
 * **Discord 提醒助手** — 使用 Claude Code 高效協作完成
 
   [專案連結](https://github.com/JuneChen1/discord-bot)
