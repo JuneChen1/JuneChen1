@@ -49,7 +49,7 @@
   </details>
   
 
-* **Discord 提醒助手** — 使用 Claude Code 高效協作完成
+* **Discord 提醒助手** — 在 Discord 建立單次或週期提醒，也支援用 CSV 批次匯入。
 
   [專案連結](https://github.com/JuneChen1/discord-bot)
   <details>
